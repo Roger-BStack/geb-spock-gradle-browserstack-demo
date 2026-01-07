@@ -1,0 +1,53 @@
+userName:
+accessKey:
+
+projectName: Geb-Spock Demos
+
+buildName: Single Demo Geb-Spock
+
+buildIdentifier: '#${BUILD_NUMBER}'
+framework: junit5
+
+platforms:
+  - os: OS X
+    osVersion: Ventura
+    browser: Safari
+    browserVersion: latest
+#  - os: OS X
+#    osVersion: Ventura
+#    browser: Chrome
+#    browserVersion: latest
+#  - os: Windows
+#    osVersion: 10
+#    browser: Edge
+#    browserVersion: latest
+  - os: Windows
+    osVersion: 11
+    browser: Chrome
+    browserVersion: latest
+#  - os: OS X
+#    osVersion: Monterey
+#    browser: firefox
+#    browserVersion: latest
+
+parallelsPerPlatform: 1
+
+#source: testng:archetype-setup:v1.5
+
+browserstackLocal: false
+#browserStackLocalOptions:
+#  forceLocal: true
+
+debug: true
+networkLogs: true
+consoleLogs: verbose
+
+
+#percy: true
+#percyCaptureMode: manual
+
+#sessionName: Search BrowserStack on Google
+#testContextOptions:
+#  skipSessionName: true
+##
+#testObservability: false
